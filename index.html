@@ -1,60 +1,61 @@
 <!DOCTYPE html>
-<html lang="us">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./app/Mobile.css">
-    <link rel="shortcut icon" href="./icon/logo_nike.png" type="image/x-icon">
-    <title>Nike</title>
-    
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Court | One step, two step, up</title>
+<meta name="description" content="A basketball shoe page where two soles step across the court as you scroll and the ball goes in.">
+<link rel="icon" href="img/black.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-<body> 
-    <div id="container">
-        <div class="image"></div>
-        <!-- TEXTS HOW TITLE OF PRODUCT AND DESCRIPTION OF PRODUCT -->
-        <div class="texts">
-            <h1 class="first_title">Tênis Nike Zoom Freak 2 Masculino</h1>
-            <p class="text_about_sneaker">Giannis tem uma combinação excepcional de altura, comprimento e velocidade raramente vistos na liga. 
-                O Zoom Freak 2 aproveita sua capacidade e o ajuda a gerar força para aprimorar sua movimentação na quadra. 
-                Uma sobreposição moldada cobre a área externa da ponta para ajudar a controlar o movimento devastador chamado "Euro step".
-                Uma nova geração de velocidade e força. A combinação do amortecimento Zoom Air no antepé e da espuma macia e ágil ajuda você a dominar sua força para adquirir velocidade na quadra.
-            </p>
-        </div>
-        <!--SNEAKER SIZE-->
-        <div class="sizes_of_sneaker">
-            <ul>
-                <a href="" onclick="aviso()"><li>37</li></a>
-                <a href="" onclick="aviso()"><li>38</li></a>
-                <a href="" onclick="aviso()"><li>40</li></a>
-                <a href="" onclick="aviso()"><li>47</li></a>
-            </ul>
-        </div>
-        <!--BUTTONS OF THE BUY-->
-        <div id="buttons">
-            <a href="" class="cart">Adicionar ao Carrinho</a>
-            <a href="" class="pet">Favoritos</a>
-        </div>
-        <!--COLOR OF SNEAKERS-->
-        <div class="color_sneakers">
-            <a href="" class="black"></a>
-            <a href="" class="white"></a>
-        </div>
-    </div>
-    <script src="./js/tool.js"></script>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Home Court</a>
+  <nav aria-label="Main"><a href="#make">The move</a><a href="#menu">Shoes</a><a href="#about">Grip</a><a href="#find">Trying on</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<svg class="lines" viewBox="0 0 1280 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="7"><circle cx="960" cy="418" r="350"/><path d="M960 0V760M0 700H1280"/></g></svg>
+  <h1><span><i>One step,</i></span> <span><i>two step, up</i></span></h1>
+  <div class="prod"><img src="img/black.webp" alt="A black basketball shoe with a pale blue sole" width="900" height="900"></div>
+  <div class="say"><p>One low shoe for quick feet, in black or in white.</p><a class="btn" href="#menu">See both</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><rect width="600" height="600" rx="22" fill="#e9a25f"/><g stroke="#d98f4b" stroke-width="3"><path d="M60 0V600"/><path d="M120 0V600"/><path d="M180 0V600"/><path d="M240 0V600"/><path d="M300 0V600"/><path d="M360 0V600"/><path d="M420 0V600"/><path d="M480 0V600"/><path d="M540 0V600"/></g><g fill="none" stroke="#fff" stroke-width="7"><path d="M40 0V130Q60 420 300 420T560 130V0"/><rect x="200" y="0" width="200" height="230" fill="#c9502d"/><circle cx="300" cy="230" r="72"/></g><path d="M250 34h100" stroke="#fff" stroke-width="10"/><circle cx="300" cy="62" r="24" fill="none" stroke="#14161f" stroke-width="8"/>
+<path id="arc" d="M330 270Q420 90 300 62" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="3 14" stroke-linecap="round"/><image class="ft" href="img/step.webp" data-x="300" data-y="512" data-r="-90" width="150" height="62" preserveAspectRatio="xMidYMid meet"/><image class="ft" href="img/step.webp" data-x="390" data-y="470" data-r="-70" width="150" height="62" preserveAspectRatio="xMidYMid meet"/><image class="ft" href="img/gstep.webp" data-x="190" data-y="350" data-r="-125" width="150" height="62" preserveAspectRatio="xMidYMid meet"/><image class="ft" href="img/gstep.webp" data-x="360" data-y="300" data-r="-60" width="150" height="62" preserveAspectRatio="xMidYMid meet"/><g id="ball"><circle r="26" fill="#f07f2a" stroke="#14161f" stroke-width="4"/><path d="M-26 0H26M0-26V26M-18-19Q-4 0-18 19M18-19Q4 0 18 19" fill="none" stroke="#14161f" stroke-width="3"/></g></svg><b id="pts">0</b></div>
+  <div><h2>The move</h2><ol id="steps">
+    <li><h3>Bounce</h3><p>Look left. Everybody looks left with you.</p></li>
+    <li><h3>Go right</h3><p>A long step, on the outside of the foot.</p></li>
+    <li><h3>No, left</h3><p>The strap over the toe keeps you inside the shoe.</p></li>
+    <li><h3>Up</h3><p>Two points. Walk back like it was nothing.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Both</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">It sticks</h2><p class="rise">The sole has lines that turn with you. On a clean floor it squeaks, which is how you know.</p><p class="rise">On a dusty floor, wipe it with your hand. Everybody does it. Nobody knows why it works.</p></div>
+  <div class="pic2 rise"><img src="img/bpair.webp" alt="Two black basketball shoes side by side" width="900" height="900" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/wpair.webp" alt="Two white basketball shoes side by side" width="900" height="900" loading="lazy"></div>
+  <div><h2 class="rise">Bring your own socks</h2><p class="rise">Come and play ten minutes in them. We have half a court, one hoop and a ball with not enough air.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(27vw,432px)"><span style="--i:0">H</span><span style="--i:1">o</span><span style="--i:2">m</span><span style="--i:3">e</span></p><div class="wrap foot"><p>Next one wins.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
-
-<!--
-    
-    
- ____      ____  _____    _____      ___  ____    ________   _______     
-|_  _|    |_  _||_   _|  |_   _|    |_  ||_  _|  |_   __  | |_   __ \    
-  \ \  /\  / /    | |      | |        | |_/ /      | |_ \_|   | |__) |   
-   \ \/  \/ /     | |      | |   _    |  __'.      |  _| _    |  __ /    
-    \  /\  /     _| |_    _| |__/ |  _| |  \ \_   _| |__/ |  _| |  \ \_  
-     \/  \/     |_____|  |________| |____||____| |________| |____| |___| 
-                                                                         
-   
-    
--->

@@ -1,9 +1,20 @@
-# Landing-page-nike
-landing page inspired by nike
+# Home Court
 
-## Desktop
-<img src="https://user-images.githubusercontent.com/73085812/152659381-9348e0e1-7e5e-4adf-9d8e-b8117f16e3ae.png" style="width: 50%; height: 50%;">
+A basketball shoe website where two soles step across the court as you scroll It works on phones and computers.
 
-## Mobile
-</img><img src="https://user-images.githubusercontent.com/73085812/152659559-5065e85e-7edb-4a94-8f15-7bf16880e694.png" style="width: 50%; height: 50%;"></img>
+Redesigned by [Anjon](https://github.com/Anjon771).
 
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Landing page nike by Wilker Lisboa The page, styles and scripts were rewritten; the images come from the original.
